@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lengua de Señas Venezolana (LSV)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ff9a9e, #fad0c4, #fad0c4, #a1c4fd);
+        }
+        
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            color: #2a5298;
+            margin: 40px 0 20px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #e9ecef;
+            font-weight: 600;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100px;
+            height: 3px;
+            background: #2a5298;
+        }
+        
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            color: #1e3c72;
+            margin: 25px 0 15px;
+            font-weight: 600;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+        
+        ul {
+            margin-left: 25px;
+            margin-bottom: 25px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            text-align: justify;
+            padding-left: 5px;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 35px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+        
+        .image-container:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .image-caption {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            padding: 15px;
+            font-style: italic;
+            color: #555;
+            font-size: 0.95rem;
+        }
+        
+        .myth-section {
+            background: linear-gradient(135deg, #f5f7fa, #e4efe9);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border-left: 5px solid #2a5298;
+            transition: transform 0.3s;
+        }
+        
+        .myth-section:hover {
+            transform: translateX(5px);
+        }
+        
+        .alphabet-section {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .alphabet-section h2 {
+            color: white;
+            border-bottom-color: rgba(255,255,255,0.3);
+        }
+        
+        .alphabet-section h2::after {
+            background: white;
+        }
+        
+        .alphabet-image-container {
+            max-width: 800px;
+            margin: 30px auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .alphabet-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .law-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2a5298;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        
+        .creator {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lengua de Señas Venezolana (LSV)</h1>
+            <p class="subtitle">Comunicación, inclusión y cultura para la comunidad sorda venezolana</p>
+        </header>
+        
+        <div class="content">
+            <div class="image-container">
+                <img src="https://arteliro.com/wp-content/uploads/2020/06/lsv-lengua-de-senas-venezolana-manos.jpg" alt="Manos representando la lengua de señas venezolana">
+                <div class="image-caption">La lengua de señas venezolana utiliza las manos, el rostro y el cuerpo para comunicarse</div>
+            </div>
+            
+            <h2>¿Qué es la lengua de señas?</h2>
+            <p>La lengua de señas es una lengua viso-gestual-espacial, basada en el uso de las manos, los ojos, el rostro, la boca y el cuerpo. Este sistema de comunicación es el que utilizan las personas con discapacidad auditiva o sordas para comunicarse con su entorno social. Es una lengua para ser vista, no para ser oída y cumplen las mismas funciones que la lengua oral para los oyentes.</p>
+            
+            <h2>¿Qué es una persona sorda y qué es una persona con discapacidad auditiva?</h2>
+            <p>Una persona sorda es alguien que tiene una pérdida auditiva profunda, lo que significa que no puede escuchar la mayoría de los sonidos, incluso con amplificación. Por otro lado, una persona con discapacidad auditiva puede tener diferentes grados de pérdida auditiva, desde leve hasta profunda. No todas las personas con discapacidad auditiva son completamente sordas; algunas pueden oír ciertos sonidos con o sin ayuda de dispositivos auditivos.</p>
+            
+            <div class="image-container">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkaqq2HBq_0SNhyMeG217wNwx4cHA4vxv4z_zwf4bUKoZrn4lwfSqrMhFIQvbNfCI8AdzyzzQdgrlc3W9DokKHXYTT5-vo3jU1gLPposaNZnYlWTjXMuA3WAWMCuq00jKqAd7RK2bcSbQ/s1600/b91578_facebook_-383792805.jpg" alt="Comunidad sorda venezolana">
+                <div class="image-caption">La comunidad sorda venezolana utiliza la LSV como medio principal de comunicación e identidad cultural</div>
+            </div>
+            
+            <h2>¿Qué es la cultura sorda?</h2>
+            <p>Se reconoce como cultura sorda al modelo que vive la comunidad sorda para conocer e interpretar el mundo, adaptarse y relacionarse con el medio que los rodea. Esto los lleva a desarrollar una identidad individual y social, a partir de determinados valores, modos de conducta, costumbres, y tradiciones compartidas como miembros de la comunidad.</p>
+            
+            <h2>Diferencia entre lengua, lenguaje y habla</h2>
+            <p>Lenguaje, lengua y habla son términos que de manera constante pero erróneamente se emplean como sinónimos; sin embargo, cada uno hace referencia a conceptos diferentes. Por un lado, la lengua es el sistema que empleamos para comunicarnos y esta se concreta a través del habla. El lenguaje es la facultad que tiene todo individuo para expresarse a través de palabras, movimientos corporales, signos o señales. Por otro lado, el habla es la expresión verbal del lenguaje que conocemos y utilizamos los seres humanos.</p>
+            
+            <h2>¿Es la lengua de señas universal?</h2>
+            <p>No hay una lengua de señas universal, ya que en cada país estas lenguas han evolucionado acorde a las necesidades culturales y sociales. Por ejemplo, la Lengua de Señas Americana (ASL) es diferente de la Lengua de Señas Española (LSE) y de la Lengua de Señas Venezolana (LSV). Cada una tiene su propio vocabulario, gramática y expresiones culturales.</p>
+            
+            <h2>Leyes que amparan a las personas sordas</h2>
+            <p>En Venezuela, las personas sordas están amparadas por varias leyes y normativas que buscan garantizar sus derechos y su inclusión en la sociedad. A nivel internacional, la Convención sobre los Derechos de las Personas con Discapacidad de la ONU, ratificada por Venezuela, establece derechos y protecciones para las personas con discapacidad, incluyendo a las personas sordas.</p>
+            
+            <div class="law-item">
+                <h3>Constitución de la República Bolivariana de Venezuela</h3>
+                <p>Establece los derechos fundamentales de todas las personas, incluyendo a las personas con discapacidad.</p>
+            </div>
+            
+            <div class="law-item">
+                <h3>Ley para las Personas con Discapacidad</h3>
+                <p>Esta ley garantiza los derechos de las personas con discapacidad, promoviendo su integración social, educativa y laboral.</p>
+            </div>
+            
+            <div class="law-item">
+                <h3>Ley Orgánica de Educación</h3>
+                <p>Asegura el derecho a la educación inclusiva y de calidad para todas las personas, incluyendo a las personas sordas.</p>
+            </div>
+            
+            <p>Estas leyes buscan asegurar que las personas sordas tengan acceso a la educación, el empleo y otros servicios esenciales en igualdad de condiciones.</p>
+            
+            <h2>Abecedario de la Lengua de Señas Venezolana</h2>
+            <div class="alphabet-section">
+                <p>El abecedario de la LSV es fundamental para deletrear palabras que no tienen un signo específico, como nombres propios o términos técnicos. A continuación, se muestra el alfabeto manual venezolano completo:</p>
+                
+                <div class="alphabet-image-container">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQKtv2BI90k2wGQGhvX_e2oCFug4Ix20v5WX2UThUf_lgjkr485XBqcs1veV2Aoe-3NEI7_sQqVzgLLUUBO6j4DWcknjMu6pST1PDyxPIHLSRlPf9G-ByHTTZu0u3aBR1V8F8-jhE1NYQ/s1600/descarga.jpg" alt="Abecedario completo de la Lengua de Señas Venezolana">
+                </div>
+                
+                <p>Practicar el abecedario es el primer paso para aprender la LSV y comunicarse con la comunidad sorda venezolana.</p>
+            </div>
+            
+            <h2>Mitos sobre las personas sordas</h2>
+            
+            <div class="myth-section">
+                <h3>Mito #1: "El sordo es mudo"</h3>
+                <p>La sordera y la mudez son dos diagnósticos completamente distintos. Muchos sordos pueden hablar. La diferencia es que no han aprendido a utilizar la lengua oral debido a la incapacidad de recibir estímulos auditivos y replicarlos según el idioma predominante en donde se desenvuelven.</p>
+            </div>
+            
+            <div class="myth-section">
+                <h3>Mito #2: "Todos los sordos saben leer los labios"</h3>
+                <p>La lectura labial es una habilidad compleja que precisa de múltiples factores por lo que no todos los sordos son buenos labio-lectores o no lo son en todos los casos y circunstancias.</p>
+            </div>
+            
+            <div class="myth-section">
+                <h3>Mito #3: "El nivel de aprendizaje del Sordo es menor al de un oyente"</h3>
+                <p>La capacidad cognitiva de un sordo y un oyente es la misma. Esta falsa creencia es común y aceptada por muchos, porque nuestro mundo está hecho mayormente para oyentes. La persona sorda tiene la plena habilidad para realizar múltiples tareas.</p>
+            </div>
+            
+            <div class="myth-section">
+                <h3>Mito #4: "Todas las personas sordas usan la lengua de signos"</h3>
+                <p>En este caso dependerá del contexto familiar, social y cultural en el que se haya desarrollado la persona sorda. Hay quienes aprenden la lengua de signos, otros aprenden la lengua oral y quienes desarrollan sistemas o códigos alternativos de comunicación.</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Lengua de Señas Venezolana (LSV) - Promoviendo la inclusión y el respeto</p>
+            <p class="creator"> 2025 - Alexandra Guerrero Morillo</p>
+        </footer>
+    </div>
+</body>
+</html>
